@@ -1,0 +1,72 @@
+{
+  "preferred_output": "Headphones (JBL Tune 670NC)",
+  "midi_device": "auto",
+  "note_map": {
+    "pad_1": 60,
+    "pad_2": 48,
+    "pad_3": 62,
+    "pad_4": 50,
+    "pad_5": 63,
+    "pad_6": 51,
+    "pad_7": 65,
+    "pad_8": 53
+  },
+  "bindings": {
+    "note_on": {
+      "pad_1": {
+        "action": "launch_admin",
+        "program": "wsl.exe",
+        "label": "WSL (Admin)"
+      },
+      "pad_2": {
+        "action": "launch_admin",
+        "program": "powershell.exe",
+        "label": "PowerShell (Admin)"
+      },
+      "pad_3": {
+        "action": "launch",
+        "program": "wt.exe",
+        "label": "Windows Terminal"
+      },
+      "pad_4": {
+        "action": "hotkey",
+        "keys": [
+          "win",
+          "e"
+        ],
+        "label": "File Explorer"
+      },
+      "pad_5": {
+        "action": "media",
+        "key": "play_pause",
+        "label": "Play / Pause"
+      },
+      "pad_6": {
+        "action": "media",
+        "key": "next_track",
+        "label": "Next Track"
+      },
+      "pad_7": {
+        "action": "media",
+        "key": "prev_track",
+        "label": "Prev Track"
+      },
+      "pad_8": {
+        "action": "media",
+        "key": "mute",
+        "label": "Mute"
+      }
+    },
+    "control_change": {
+      "1": {
+        "action": "volume",
+        "label": "System Volume"
+      }
+    },
+    "pitchwheel": {
+      "default": {
+        "action": "pitch"
+      }
+    }
+  }
+}
